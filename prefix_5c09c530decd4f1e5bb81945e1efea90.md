@@ -5,7 +5,7 @@
 - 获取用户token
 
 **请求URL：** 
-- `https://api-ugo-web.itheima.net/api/public/v1/users/wxlogin`
+- `https://api-hmugo-web.itheima.net/api/public/v1/users/wxlogin`
 
 **请求方式：**
 

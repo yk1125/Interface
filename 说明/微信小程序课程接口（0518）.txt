@@ -15,3 +15,5 @@ https://applet-base-api-t.itheima.net/docs-uni-shop/index.htm
 进入公司之后，公司会给开放开发者权限，接口就没问题了
 
 登录接口是不影响后续学习的
+
+另外 有一个登录接口 我让相光写 等没问题了我再push上去 到时候有问题可以和我说

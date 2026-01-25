@@ -5,7 +5,7 @@
 - 获取支付参数
 
 **请求URL：** 
-- ` https://api-ugo-web.itheima.net/api/public/v1/my/orders/req_unifiedorder `
+- ` https://api-hmugo-web.itheima.net/api/public/v1/my/orders/req_unifiedorder `
 
 **请求方式：**
 

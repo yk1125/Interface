@@ -4,7 +4,7 @@
 - 商品列表搜索
 
 **请求URL：** 
-- ` https://api-ugo-web.itheima.net/api/public/v1/goods/search `
+- ` https://api-hmugo-web.itheima.net/api/public/v1/goods/search `
 
 **请求方式：**
 - GET
